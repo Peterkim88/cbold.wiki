@@ -1,1 +1,1 @@
-Welcome to Congo Basin!
+Welcome to Congo Basin wiki!
