@@ -1,29 +1,25 @@
 #  MVP List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Congo Basin, an Amazon clone, is an ecommerce platform that allows users to purchase products that are listed for sale by selling parties.
 
-### 1. Hosting on Heroku (04/03/2018)
+### 1. Hosting on Heroku (03/18/2022, 1 day)
 
-### 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+### 2. New account creation, login, and guest/demo login (03/22/2022, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (adding items to cart, checking out)
 
-### 3. Chirps (04/06/2018, 2 days)
-  + Logged in users can create chirps
-  + Users can view a list chirps
-  + Logged in users can edit existing chirps
+### 3. Set up database with listings (03/25/2022, 3 days)
+  + Users can view listings
+  + Users can filter through categories
+  + Users can search listings via search bar
 
-### 4. Likes (04/10/2018, 2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+### 4. Shopping cart (03/29/2022, 2 days)
+  + Logged in users can add items to shopping carts
+  + Logged in users can wishlist items to see them future sessions
+  + Logged in users can checkout the items in their shopping carts
 
-### 5. Dashboard and Profile (04/11/2018, 1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5. Order and transaction history (03/30/2022, 1 day)
+  + Users have access to their past orders
 
-### 6. Search Users (04/12/2018, 1 day)
-  + Users can search for other users through text to see that user's profile
-
-### 7. Production README (04/13/2018, 0.5 days)
-
+### 6. Production README (03/31/2022, 0.5 day)

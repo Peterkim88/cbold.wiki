@@ -1,6 +1,6 @@
 # Backend Routes
 
-## HTML
+<!-- ## HTML
 
 + `GET /` - `StaticPagesController#root`
 
@@ -25,4 +25,4 @@
 + `POST /api/likes` - like a chirp
 + `DELETE /api/likes/:id` - unlike a chirp
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state). 
+Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).  -->

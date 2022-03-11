@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `users`
+## `shopper`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -14,35 +14,49 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many chirps`
-+ `has_many likes`
++ `has_many wishlist`
   
-## `chirps`
+## `wishlist`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `shopper_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
-+ index on `author_id`
-+ `belongs_to author`
++ `shopper_id` references `shopper`
++ index on `shopper_id`
++ `belongs_to user`
   
-## `likes`
+## `cart`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `shopper_id`      | integer   | not null, indexed, foreign key |
+| `item_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
-+ `belongs_to chirp`
++ `shopper_id` references `shopper`  
++ `item_id` references `items`
++ index on `[:item_id, :shopper_id], unique: true`
++ `belongs_to item`
 + `belongs_to user`
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
+## `items`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `cart_id`         | integer   | indexed, foreign key           |
+<!-- | `vendor_id`       | integer   | not null, indexed, foreign key |              -->
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `shopper_id` references `shopper`  
++ `item_id` references `items`
++ index on `[:item_id, :cart_id], unique: true`
++ `belongs_to item`
+<!-- + `belongs_to vendor` -->
+
+// We don't need a separate index for `shopper_id` because the first index adds it for us.

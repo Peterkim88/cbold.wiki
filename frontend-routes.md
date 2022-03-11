@@ -1,5 +1,5 @@
 ## Frontend Routes
-+ `/`
+<!-- + `/`
   + `Splash`
 + `/login`
   + `SessionForm`
@@ -17,4 +17,4 @@
 + `/chirps/:chirpId`
   + `ChirpShow`
 + `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `ChirpForm` -->

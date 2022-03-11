@@ -1,8 +1,8 @@
-Welcome to the bluebird wiki!
+Welcome to the Congo Basin wiki!
 
-# Bluebird Design Documents
+# Congo Basin Design Documents
 
-[Bluebird Live]()
+[Congo Basin Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
