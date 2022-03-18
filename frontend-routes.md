@@ -1,20 +1,20 @@
 ## Frontend Routes
-<!-- + `/`
++ `/`
   + `Splash`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
++ `/Cart`
+  + `CartIndex`
+    + `CartIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
+  + `CartIndex`
+    + `CartIndexItem`
++ `/reviews/new`
+  + `ReviewForm`
++ `/reviews/:reviewId`
   + `ChirpShow`
 + `/chirps/:chirpId/edit`
-  + `ChirpForm` -->
+  + `ChirpForm`
