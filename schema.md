@@ -15,27 +15,15 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many wishlist`
-  
-## `cart`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `shopper_id`      | integer   | not null, indexed, foreign key |
-| `item_id`         | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `shopper_id` references `shopper`  
-+ `item_id` references `items`
-+ index on `[:item_id, :shopper_id], unique: true`
-+ `belongs_to item`
-+ `belongs_to user`
 
 ## `items`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `cart_id`         | integer   | indexed, foreign key           |
+| `name`            | string    | not null                       |
+| `description`     | text      | not null                       |
+| `price`           | integer   | not null                       |
+| `review_id`       | integer   | indexed, foreign key           |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
