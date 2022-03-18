@@ -43,6 +43,19 @@
 + `item_id` references `items`
 + index on `[:item_id, :cart_id], unique: true`
 + `belongs_to item`
-<!-- + `belongs_to vendor` -->
 
-// We don't need a separate index for `shopper_id` because the first index adds it for us.
+## `reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `review`          | text      | not null                       |
+| `rating`          | integer   | not null                       |
+| `item_id`         | integer   | indexed, foreign key           |
+| `author_id`       | integer   | indexed, foreign key           |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `reviews_id` references `review`  
++ `item_id` references `items`
++ `belongs_to item`
++ `belongs to user`
