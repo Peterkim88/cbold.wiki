@@ -1,3 +1,7 @@
+Extensive product listing,
+Search Bar,
+Options for profile, cart, etc.
+
 <!-- ```js
 {
   entities: {
