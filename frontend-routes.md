@@ -15,6 +15,6 @@
 + `/reviews/new`
   + `ReviewForm`
 + `/reviews/:reviewId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `ReviewShow`
++ `/reviews/:reviewId/edit`
+  + `ReviewForm`
