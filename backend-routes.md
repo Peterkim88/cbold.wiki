@@ -1,28 +1,26 @@
 # Backend Routes
 
-<!-- ## HTML
+## HTML
 
 + `GET /` - `StaticPagesController#root`
 
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
++ `GET /api/users` - returns the user information
 + `POST /api/users` - sign up
 
 ### `session`
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `cart`
++ `GET /api/cart` - returns products in cart
++ `GET /api/cart/:product_id` - returns product
++ `POST /api/cart` - creates a product in cart
++ `PATCH /api/cart/:id` - edit a product in cart
++ `DELETE /api/cart/:id` - remove a product in cart
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes/:id` - unlike a chirp
-
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).  -->
+### `reviews`
++ `POST /api/reviews` - leave review of a product
++ `DELETE /api/reviews/:id` - delete review of a product
