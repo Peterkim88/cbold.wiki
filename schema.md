@@ -16,19 +16,6 @@
 + index on `session_token, unique: true`
 + `has_many wishlist`
   
-## `wishlist`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `shopper_id`         | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ `shopper_id` references `shopper`
-+ index on `shopper_id`
-+ `belongs_to user`
-  
 ## `cart`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -49,7 +36,6 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `cart_id`         | integer   | indexed, foreign key           |
-<!-- | `vendor_id`       | integer   | not null, indexed, foreign key |              -->
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
