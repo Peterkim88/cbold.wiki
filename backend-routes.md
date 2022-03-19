@@ -27,4 +27,5 @@
 
 ### `reviews`
 + `POST /api/reviews` - leave review of a product
++ `PATCH /api/reviews` - edit review of a product
 + `DELETE /api/reviews/:id` - delete review of a product
