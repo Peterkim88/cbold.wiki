@@ -15,7 +15,7 @@ Options for profile, cart, etc.
       2: {
         id: 2,
         name: "laptop",
-        description: "buy before going to A/A",
+        description: "to be stolen by uber driver",
         price: "$2500.00"
       },
       3: {
@@ -45,7 +45,7 @@ Options for profile, cart, etc.
     review: {
         1: {
            id: 1, 
-           review: "never received it, some uber driver just dipped",
+           review: "never received it........",
            rating: 1,
            item_id: 2,
            author_id: 33
