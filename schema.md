@@ -30,6 +30,34 @@
 + `shopper_id` references `shopper`  
 + `item_id` references `items`
 + index on `[:item_id, :cart_id], unique: true`
++ `has_many categories`
+
+## `category`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `price`           | integer   | not null                       |
+| `item_id`         | integer   | indexed, foreign key           |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `category_id` references `category`  
++ `item_id` references `items`
++ `belongs_to item`
+
+## `cart_items`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `quantity`        | integer   | not null                       |
+| `shopper_id`      | integer   | indexed, foreign key           |
+| `item_id`         | integer   | indexed, foreign key           |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `category_id` references `category`  
++ `item_id` references `items`
 + `belongs_to item`
 
 ## `reviews`
