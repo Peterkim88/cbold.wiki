@@ -5,13 +5,13 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/Cart`
-  + `CartIndex`
-    + `CartIndexItem`
-+ `/users/:userId`
-  + `ProfileComponent`
-  + `CartIndex`
-    + `CartIndexItem`
++ `/Cart_items`
+  + `Cart_items_index`
++ `/products/
+  + `ProductsIndex`
+    + `ProductIndexItem`
++ `/products/:productId`
+  + `ProductsShow`
 + `/reviews/new`
   + `ReviewForm`
 + `/reviews/:reviewId`
