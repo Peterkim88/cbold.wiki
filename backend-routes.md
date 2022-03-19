@@ -14,12 +14,19 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `cart`
-+ `GET /api/cart` - returns products in cart
-+ `GET /api/cart/:product_id` - returns product
-+ `POST /api/cart` - creates a product in cart
-+ `PATCH /api/cart/:id` - edit a product in cart
-+ `DELETE /api/cart/:id` - remove a product in cart
+### `items`
++ `GET /api/items` - returns products in cart
++ `GET /api/items/:product_id` - returns product
++ `POST /api/items/new` - creates a product in cart
++ `PATCH /api/items/:item_id` - edit a product in cart
++ `DELETE /api/items/:item_id` - remove a product in cart
+
+### `cart_items`
++ `GET /api/cart_items` - returns products in cart
++ `GET /api/cart_items/:product_id` - returns product
++ `POST /api/cart_items/new` - creates a product in cart
++ `PATCH /api/cart_items/:item_id` - edit a product in cart
++ `DELETE /api/cart_items/:item_id` - remove a product in cart
 
 ### `reviews`
 + `POST /api/reviews` - leave review of a product
