@@ -5,50 +5,60 @@ Options for profile, cart, etc.
 ```js
 {
   entities: {
-    chirps: {
+    products: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        name: "shampoo",
+        description: "wash your hair",
+        price: "$500.00"
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        name: "laptop",
+        description: "buy before going to A/A",
+        price: "$2500.00"
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
+        name: "socks",
+        description: "feet smells",
+        price: "$20.00"
+      },
     },
     users: {
-      11: {
+      12: {
         id: 11,
-        username: "blue_macaw",       
+        username: "blue_congo",
+        email: "blue_congo@amazon.com"
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+      21: {
+        id: 21,
+        username: "red_basin",
+        email: "red_basin@amazon.com"
+      },
+      33: {
+        id: 33,
+        username: "J_Wong",
+        email: "j_wong@amazon.com"
+      },
     },
-    likes: {
+    review: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           review: "never received it, some uber driver just dipped",
+           rating: 1,
+           item_id: 2,
+           author_id: 33
         }
     }
   },
   ui: {
     loading: true/false,
-    modal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["review cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 12 }
 }
 ```
