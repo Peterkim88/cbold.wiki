@@ -7,7 +7,7 @@
   + `SessionForm`
 + `/Cart_items`
   + `Cart_items_index`
-+ `/products/
++ `/products/`
   + `ProductsIndex`
     + `ProductIndexItem`
 + `/products/:productId`
