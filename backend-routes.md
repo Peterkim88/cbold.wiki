@@ -17,9 +17,6 @@
 ### `items`
 + `GET /api/items` - returns products in cart
 + `GET /api/items/:product_id` - returns product
-+ `POST /api/items/new` - creates a product in cart
-+ `PATCH /api/items/:item_id` - edit a product in cart
-+ `DELETE /api/items/:item_id` - remove a product in cart
 
 ### `cart_items`
 + `GET /api/cart_items` - returns products in cart
