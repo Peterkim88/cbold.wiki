@@ -2,7 +2,7 @@ Extensive product listing,
 Search Bar,
 Options for profile, cart, etc.
 
-<!-- ```js
+```js
 {
   entities: {
     chirps: {
@@ -51,4 +51,4 @@ Options for profile, cart, etc.
   },
   session: { currentUserId: 25 }
 }
-``` -->
+```
